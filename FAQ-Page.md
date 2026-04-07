@@ -1,3 +1,12 @@
+## Table of Contents
+* [How do I report a bug?](#how-do-i-report-a-bug)
+* [Who do I contact for access?](#who-do-i-contact-for-access)
+* [How often is the data updated?](#how-often-is-the-data-updated)
+
+---
+
+
+
 **How do I report a bug?**
 Please open a new Issue in the main repository and label it as a "bug.“
 
