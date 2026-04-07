@@ -15,3 +15,7 @@ Contact the Project Lead or your department manager to be added to the GitHub Or
 
 **How often is the data updated?**
 The automation scripts run every night at 12:00 AM UTC.
+
+On Project Overview: Check out the [[Tools We Use]] or visit our [[FAQ]].
+On Tools We Use: Questions? See the [[FAQ]] or return to the [[Project Overview]].
+On FAQ: Back to [[Project Overview]].
